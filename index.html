@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boreal Monolith Studio</title>
+    <style>
+        /* Общие стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background-color: #ffffff;
+            scroll-behavior: smooth;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Шапка / Навигация */
+        header {
+            width: 100%;
+            padding: 20px 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            font-size: 14px;
+            border-bottom: 1px solid #f0f0f0;
+            position: fixed;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            z-index: 1000;
+        }
+        header a {
+            color: #666;
+            transition: color 0.3s;
+        }
+        header a:hover {
+            color: #4a90e2;
+        }
+
+        /* Контейнер для секций */
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        /* Главная секция */
+        #main {
+            background-color: #ffffff;
+        }
+        h1 {
+            font-size: 42px;
+            font-weight: 500;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+        .subtitle {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        .logo-container img {
+            max-width: 400px;
+            width: 100%;
+            height: auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 4px;
+        }
+
+        /* Секция Контакты */
+        #contacts {
+            background-color: #fafafa;
+            border-top: 1px solid #eee;
+        }
+        h2 {
+            font-size: 32px;
+            font-weight: 500;
+            margin-bottom: 30px;
+        }
+        .email {
+            font-size: 16px;
+            color: #4a90e2;
+            margin-bottom: 40px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .email:hover {
+            text-decoration: underline;
+        }
+
+        /* Социальные сети */
+        .social-links {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+        }
+        .social-links a {
+            opacity: 0.7;
+            transition: opacity 0.3s, transform 0.3s;
+        }
+        .social-links a:hover {
+            opacity: 1;
+            transform: translateY(-2px);
+        }
+        .social-links svg {
+            width: 24px;
+            height: 24px;
+            fill: #333;
+        }
+
+        /* Адаптивность для мобильных */
+        @media (max-width: 600px) {
+            h1 { font-size: 32px; }
+            .subtitle { font-size: 16px; }
+            .logo-container img { max-width: 280px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Навигация -->
+    <header>
+        <a href="#main">Главная</a>
+        <a href="#contacts">Контакты</a>
+    </header>
+
+    <!-- Главный блок -->
+    <section id="main">
+        <h1>Boreal Monolith Studio</h1>
+        <p class="subtitle">Разработка игр, приложений и прочего софта!</p>
+        <div class="logo-container">
+            <!-- Замените logo.jpg на имя вашего файла картинки -->
+            <img src="logo.jpg" alt="Boreal Monolith Studio Logo">
+        </div>
+    </section>
+
+    <!-- Блок контактов -->
+    <section id="contacts">
+        <h2>Контакты</h2>
+        
+        <!-- Ссылка на почту -->
+        <a href="mailto:veyron104@gmail.com" class="email">
+            ✉ veyron104@gmail.com
+        </a>
+
+        <!-- Иконки соцсетей (VK и YouTube) -->
+        <div class="social-links">
+            <!-- VK -->
+            <a href="https://vk.com/principalitiesonline" target="_blank" title="ВКонтакте">
+                <img src="vk.png" alt="ВКонтакте">
+            </a>
+            
+            <!-- YouTube -->
+            <a href="https://youtube.com/@BorealMonolithStudio" target="_blank" title="YouTube">
+                <img src="youtube.png" alt="YouTube">
+            </a>
+        </div>
+    </section>
+
+</body>
+</html>
